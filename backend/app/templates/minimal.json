@@ -1,0 +1,124 @@
+{
+  "id": "minimal",
+  "name": "Minimal",
+  "description": "Clean white design with subtle lines and minimal approach",
+  "category": "minimal",
+  "is_premium": false,
+  "fields": [
+    {
+      "key": "name",
+      "label": "Full Name",
+      "type": "text",
+      "required": true,
+      "placeholder": "John Doe"
+    },
+    {
+      "key": "title",
+      "label": "Job Title",
+      "type": "text",
+      "required": true,
+      "placeholder": "Senior Developer"
+    },
+    {
+      "key": "company",
+      "label": "Company",
+      "type": "text",
+      "required": true,
+      "placeholder": "Tech Corp"
+    },
+    {
+      "key": "phone",
+      "label": "Phone Number",
+      "type": "tel",
+      "required": true,
+      "placeholder": "+1 234 567 8900"
+    },
+    {
+      "key": "email",
+      "label": "Email",
+      "type": "email",
+      "required": true,
+      "placeholder": "john@company.com"
+    },
+    {
+      "key": "website",
+      "label": "Website",
+      "type": "url",
+      "required": true,
+      "placeholder": "www.company.com"
+    },
+    {
+      "key": "address",
+      "label": "Address",
+      "type": "text",
+      "required": false,
+      "placeholder": "123 Business St, City, State"
+    },
+    {
+      "key": "linkedin",
+      "label": "LinkedIn",
+      "type": "text",
+      "required": false,
+      "placeholder": "linkedin.com/in/johndoe"
+    },
+    {
+      "key": "twitter",
+      "label": "Twitter",
+      "type": "text",
+      "required": false,
+      "placeholder": "@johndoe"
+    },
+    {
+      "key": "facebook",
+      "label": "Facebook",
+      "type": "text",
+      "required": false,
+      "placeholder": "facebook.com/johndoe"
+    },
+    {
+      "key": "logo",
+      "label": "Company Logo",
+      "type": "image",
+      "required": false
+    },
+    {
+      "key": "qr_code",
+      "label": "QR Code",
+      "type": "qr_code",
+      "required": false,
+      "auto_generate": true
+    }
+  ],
+  "styles": {
+    "front": {
+      "background": {
+        "type": "solid",
+        "color": "#ffffff"
+      },
+      "text_color": "#374151",
+      "accent_color": "#6b7280",
+      "border_color": "#e5e7eb",
+      "layout": {
+        "type": "vertical"
+      }
+    },
+    "back": {
+      "background": {
+        "type": "solid",
+        "color": "#ffffff"
+      },
+      "text_color": "#374151",
+      "accent_color": "#6b7280",
+      "border_color": "#e5e7eb",
+      "layout": {
+        "type": "centered"
+      }
+    }
+  },
+  "features": ["qr_code", "social_links", "clickable_contacts", "double_sided", "minimal_design"],
+  "preview": {
+    "front_colors": ["#ffffff", "#374151"],
+    "back_colors": ["#ffffff", "#6b7280"],
+    "style": "minimal"
+  }
+}

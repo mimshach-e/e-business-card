@@ -1,0 +1,129 @@
+{
+  "id": "professional",
+  "name": "Professional Business Card",
+  "description": "Classic professional design with navy blue front and light blue back",
+  "category": "business",
+  "is_premium": false,
+  "fields": [
+    {
+      "key": "name",
+      "label": "Full Name",
+      "type": "text",
+      "required": true,
+      "placeholder": "John Doe"
+    },
+    {
+      "key": "title",
+      "label": "Job Title",
+      "type": "text",
+      "required": true,
+      "placeholder": "Senior Developer"
+    },
+    {
+      "key": "company",
+      "label": "Company",
+      "type": "text",
+      "required": true,
+      "placeholder": "Tech Corp"
+    },
+    {
+      "key": "phone",
+      "label": "Phone Number",
+      "type": "tel",
+      "required": true,
+      "placeholder": "+1 234 567 8900"
+    },
+    {
+      "key": "email",
+      "label": "Email",
+      "type": "email",
+      "required": true,
+      "placeholder": "john@company.com"
+    },
+    {
+      "key": "website",
+      "label": "Website",
+      "type": "url",
+      "required": true,
+      "placeholder": "www.company.com"
+    },
+    {
+      "key": "address",
+      "label": "Address",
+      "type": "text",
+      "required": false,
+      "placeholder": "123 Business St, City, State"
+    },
+    {
+      "key": "linkedin",
+      "label": "LinkedIn",
+      "type": "text",
+      "required": false,
+      "placeholder": "linkedin.com/in/johndoe"
+    },
+    {
+      "key": "twitter",
+      "label": "Twitter",
+      "type": "text",
+      "required": false,
+      "placeholder": "@johndoe"
+    },
+    {
+      "key": "facebook",
+      "label": "Facebook",
+      "type": "text",
+      "required": false,
+      "placeholder": "facebook.com/johndoe"
+    },
+    {
+      "key": "logo",
+      "label": "Company Logo",
+      "type": "image",
+      "required": false
+    },
+    {
+      "key": "qr_code",
+      "label": "QR Code",
+      "type": "qr_code",
+      "required": false,
+      "auto_generate": true
+    },
+    {
+      "key": "backgroundImage",
+      "label": "Card Background Image",
+      "type": "image",
+      "required": false
+    }
+  ],
+  "styles": {
+    "front": {
+      "background": {
+        "type": "gradient",
+        "colors": ["#1e3a8a", "#1e40af"]
+      },
+      "text_color": "#ffffff",
+      "accent_color": "#3b82f6",
+      "layout": {
+        "type": "split",
+        "ratio": "70:30"
+      }
+    },
+    "back": {
+      "background": {
+        "type": "gradient",
+        "colors": ["#dbeafe", "#bfdbfe"]
+      },
+      "text_color": "#374151",
+      "accent_color": "#2563eb",
+      "layout": {
+        "type": "centered"
+      }
+    }
+  },
+  "features": ["qr_code", "social_links", "clickable_contacts", "double_sided"],
+  "preview": {
+    "front_colors": ["#1e3a8a", "#ffffff"],
+    "back_colors": ["#dbeafe", "#2563eb"],
+    "style": "professional"
+  }
+}

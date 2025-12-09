@@ -1,0 +1,125 @@
+{
+  "id": "modern",
+  "name": "Modern Tech",
+  "description": "Dark theme with cyan/purple gradients and geometric patterns",
+  "category": "tech",
+  "is_premium": false,
+  "fields": [
+    {
+      "key": "name",
+      "label": "Full Name",
+      "type": "text",
+      "required": true,
+      "placeholder": "John Doe"
+    },
+    {
+      "key": "title",
+      "label": "Job Title",
+      "type": "text",
+      "required": true,
+      "placeholder": "Senior Developer"
+    },
+    {
+      "key": "company",
+      "label": "Company",
+      "type": "text",
+      "required": true,
+      "placeholder": "Tech Corp"
+    },
+    {
+      "key": "phone",
+      "label": "Phone Number",
+      "type": "tel",
+      "required": true,
+      "placeholder": "+1 234 567 8900"
+    },
+    {
+      "key": "email",
+      "label": "Email",
+      "type": "email",
+      "required": true,
+      "placeholder": "john@company.com"
+    },
+    {
+      "key": "website",
+      "label": "Website",
+      "type": "url",
+      "required": true,
+      "placeholder": "www.company.com"
+    },
+    {
+      "key": "address",
+      "label": "Address",
+      "type": "text",
+      "required": false,
+      "placeholder": "123 Tech Street, City, State"
+    },
+    {
+      "key": "linkedin",
+      "label": "LinkedIn",
+      "type": "text",
+      "required": false,
+      "placeholder": "linkedin.com/in/johndoe"
+    },
+    {
+      "key": "twitter",
+      "label": "Twitter",
+      "type": "text",
+      "required": false,
+      "placeholder": "@johndoe"
+    },
+    {
+      "key": "facebook",
+      "label": "Facebook",
+      "type": "text",
+      "required": false,
+      "placeholder": "facebook.com/johndoe"
+    },
+    {
+      "key": "logo",
+      "label": "Company Logo",
+      "type": "image",
+      "required": false
+    },
+    {
+      "key": "qr_code",
+      "label": "QR Code",
+      "type": "qr_code",
+      "required": false,
+      "auto_generate": true
+    }
+  ],
+  "styles": {
+    "front": {
+      "background": {
+        "type": "gradient",
+        "colors": ["#111827", "#000000"]
+      },
+      "text_color": "#ffffff",
+      "accent_color": "#06b6d4",
+      "secondary_accent": "#a855f7",
+      "layout": {
+        "type": "split",
+        "ratio": "70:30"
+      }
+    },
+    "back": {
+      "background": {
+        "type": "gradient",
+        "colors": ["#111827", "#000000"]
+      },
+      "text_color": "#d1d5db",
+      "accent_color": "#06b6d4",
+      "secondary_accent": "#a855f7",
+      "layout": {
+        "type": "centered"
+      }
+    }
+  },
+  "features": ["qr_code", "social_links", "clickable_contacts", "double_sided", "geometric_patterns"],
+  "preview": {
+    "front_colors": ["#111827", "#06b6d4"],
+    "back_colors": ["#111827", "#a855f7"],
+    "style": "modern_tech"
+  }
+}
